@@ -20,7 +20,9 @@ is everything around the page.
 
 ## Install
 
-From the [OpenStore](https://open-store.io/app/tarantula.fogos) on an Ubuntu Touch 24.04 device (arm64).
+Tarantula isn't on the OpenStore yet: the store accepts Qt 6 apps only from Ubuntu Touch 26.04 on
+([details](https://github.com/phone-project/tarantula/issues/1)). Until then, build it yourself as described below and
+install the click on an Ubuntu Touch 24.04 device (arm64).
 
 ## Build
 
